@@ -109,6 +109,9 @@ h2 { font: clamp(1.7rem, 3.6vw, 3rem)/1.12 var(--display); letter-spacing: -.025
 .fx .nodes img { width: 100%; display: block; }
 .fx .lead { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); align-items: start; }
 .fx .lead .nodes { margin-top: 32px; }
+.fx .wide { grid-template-columns: 1fr; gap: 40px; }
+.fx .wide > div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: 56px; align-items: start; }
+.fx .wide > div > .nodes { grid-column: 2; grid-row: 1 / span 3; margin-top: 0; }
 /* proof */
 .proof { display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; align-items: center; margin-top: 64px; }
 .proof .frame { position: relative; border-radius: 22px; overflow: hidden; border: 1px solid var(--line); }
@@ -205,6 +208,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 24px; flex-wr
   .proof { grid-template-columns: 1fr; }
   .fx article, .fx .lead { grid-template-columns: 1fr; gap: 26px; }
   .fx article .shot { order: 0 !important; }
+  .fx .wide > div { grid-template-columns: 1fr; }
+  .fx .wide > div > .nodes { grid-column: auto; grid-row: auto; margin-top: 26px; }
   .news .rel { grid-template-columns: 1fr; gap: 18px; }
 }
 @media (max-width: 600px) {
@@ -311,7 +316,16 @@ src="https://www.facebook.com/tr?id=4903710306530758&ev=PageView&noscript=1"
     <p class="sub">There are no Spectra materials to learn. Each effect below starts the moment a stock Principled BSDF asks for it.
     Here is the render, and the node setup that triggered it.</p>
     <div class="fx">
-      <article class="lead" style="--c:#ff3b2f">
+      <article class="lead wide" style="--c:#00b4ff">
+        <figure class="shot"><img src="assets/gallery/fx/grating.webp" alt="Two renders side by side: a polished grating sphere splitting a light into a rainbow column, and a CD in an open jewel case throwing rainbow fans, rendered by Spectra" loading="lazy"></figure>
+        <div>
+          <h3>Diffraction grating</h3>
+          <p>The rainbow sheen of a CD or a holographic foil, split into its orders by the groove spacing. The colour fans follow the light, the way a real disc does.</p>
+          <p class="trig">Metallic 0.5 or more, Roughness under 0.08, Thin Film Thickness of 1000 nm or more. The thickness sets the groove spacing; Anisotropy above 0 runs the grooves along the UV tangent, turned by Anisotropic Rotation.</p>
+          <figure class="nodes"><img src="assets/gallery/fx/nodes_grating.webp" alt="Principled BSDF with Metallic 1, low Roughness and a 1600 nm Thin Film Thickness" loading="lazy"></figure>
+        </div>
+      </article>
+      <article style="--c:#ff3b2f">
         <figure class="shot"><img src="assets/gallery/fx/glints.webp" alt="Red car paint with sparkling metallic flakes rendered by Spectra" loading="lazy"></figure>
         <div>
           <h3>Glints</h3>
@@ -345,15 +359,6 @@ src="https://www.facebook.com/tr?id=4903710306530758&ev=PageView&noscript=1"
           <p>Diamonds and prisms that throw coloured fire, because the index of refraction changes with wavelength.</p>
           <p class="trig">Transmission above 0, IOR above 1, and a Dispersion Abbe Number (Blender 5.3).</p>
           <figure class="nodes"><img src="assets/gallery/fx/nodes_dispersion.webp" alt="Principled BSDF with Transmission 1, IOR 2.42 and Abbe number 55" loading="lazy"></figure>
-        </div>
-      </article>
-      <article style="--c:#00b4ff">
-        <figure class="shot"><img src="assets/gallery/fx/grating.webp" alt="Two renders side by side: a polished grating sphere splitting a light into a rainbow column, and a CD in an open jewel case throwing rainbow fans, rendered by Spectra" loading="lazy"></figure>
-        <div>
-          <h3>Diffraction grating</h3>
-          <p>The rainbow sheen of a CD or a holographic foil, split into its orders by the groove spacing. The colour fans follow the light, the way a real disc does.</p>
-          <p class="trig">Metallic 0.5 or more, Roughness under 0.08, Thin Film Thickness of 1000 nm or more. The thickness sets the groove spacing; Anisotropy above 0 runs the grooves along the UV tangent, turned by Anisotropic Rotation.</p>
-          <figure class="nodes"><img src="assets/gallery/fx/nodes_grating.webp" alt="Principled BSDF with Metallic 1, low Roughness and a 1600 nm Thin Film Thickness" loading="lazy"></figure>
         </div>
       </article>
     </div>
