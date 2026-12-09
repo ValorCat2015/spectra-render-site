@@ -110,6 +110,7 @@ h2 { font: clamp(1.7rem, 3.6vw, 3rem)/1.12 var(--display); letter-spacing: -.025
 .fx .lead { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); align-items: start; }
 .fx .lead .nodes { margin-top: 32px; }
 .fx .wide { grid-template-columns: 1fr; gap: 40px; }
+.fx .wide > .shot { width: 75%; justify-self: center; }
 .fx .wide > div { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); column-gap: 56px; align-items: start; }
 .fx .wide > div > .nodes { grid-column: 2; grid-row: 1 / span 3; margin-top: 0; }
 /* proof */
@@ -209,6 +210,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 24px; flex-wr
   .fx article, .fx .lead { grid-template-columns: 1fr; gap: 26px; }
   .fx article .shot { order: 0 !important; }
   .fx .wide > div { grid-template-columns: 1fr; }
+  .fx .wide > .shot { width: 100%; }
   .fx .wide > div > .nodes { grid-column: auto; grid-row: auto; margin-top: 26px; }
   .news .rel { grid-template-columns: 1fr; gap: 18px; }
 }
