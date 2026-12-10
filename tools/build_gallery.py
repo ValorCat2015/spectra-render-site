@@ -74,7 +74,8 @@ def main() -> None:
         key, crop = slug(src.stem), int(item.get("crop_top", 0))
         built = (build_video if src.suffix.lower() in VIDEO else build_still)(src, key, crop)
         manifest.append(built | {"title": item.get("title") or title_of(src.stem),
-                                 "caption": item.get("caption", ""), "tag": item.get("tag", "")})
+                                 "caption": item.get("caption", ""), "tag": item.get("tag", "")}
+                        | ({"reel": item["reel"]} if "reel" in item else {}))
         print(f"ok  {src.name} -> {built['src']}")
     js = "window.GALLERY = " + json.dumps(manifest, indent=1) + ";\n"
     (OUT / "manifest.js").write_text(js)

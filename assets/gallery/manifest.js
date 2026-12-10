@@ -15,9 +15,10 @@ window.GALLERY = [
   "thumb": "assets/gallery/hair-groom-poster.webp",
   "w": 1094,
   "h": 1164,
-  "title": "Hair",
-  "caption": "Every strand a real curve, from a macro close-up out to the whole head. Live in Spectra's viewport.",
-  "tag": "Hair"
+  "title": "Live viewport: Mark",
+  "caption": "A full strand groom, from a macro close-up out to the whole head, path traced interactively in Blender's Rendered viewport on a laptop. No offline render.",
+  "tag": "Realtime",
+  "reel": 3
  },
  {
   "type": "image",
@@ -37,7 +38,8 @@ window.GALLERY = [
   "h": 816,
   "title": "Live viewport: Mantis",
   "caption": "From the whole animal down to the facets of its eye and the hairs on its legs. Live viewport render on a laptop, with real-time wave-optics lens simulation.",
-  "tag": "Realtime"
+  "tag": "Realtime",
+  "reel": 1
  },
  {
   "type": "video",
@@ -47,7 +49,8 @@ window.GALLERY = [
   "h": 1140,
   "title": "Live viewport: Science Lab",
   "caption": "Flying through the new lab set, captured straight from Blender's Rendered viewport on a laptop. No offline render.",
-  "tag": "Realtime"
+  "tag": "Realtime",
+  "reel": 2
  },
  {
   "type": "image",
@@ -68,16 +71,6 @@ window.GALLERY = [
   "title": "Ant",
   "caption": "Glinting head plates and serrated mandibles, up close with a shallow depth of field.",
   "tag": "Creature"
- },
- {
-  "type": "video",
-  "src": "assets/gallery/mark.mp4",
-  "thumb": "assets/gallery/mark-poster.webp",
-  "w": 834,
-  "h": 720,
-  "title": "Live viewport: Mark",
-  "caption": "Captured straight from Blender's Rendered viewport. No offline render.",
-  "tag": "Realtime"
  },
  {
   "type": "image",

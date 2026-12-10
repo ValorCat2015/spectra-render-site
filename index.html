@@ -505,7 +505,7 @@ src="https://www.facebook.com/tr?id=4903710306530758&ev=PageView&noscript=1"
 })();
 </script>
 <script>if (new URLSearchParams(location.search).get("beta") === "thanks") { fbq("track", "Lead"); document.getElementById("beta").classList.add("done"); history.replaceState(null, "", location.pathname + location.hash); }</script>
-<script src="assets/gallery/manifest.js?v=2b4ce39a"></script>
+<script src="assets/gallery/manifest.js?v=5849c95a"></script>
 <script>
 (() => {
   const G = window.GALLERY || [];
@@ -537,7 +537,7 @@ src="https://www.facebook.com/tr?id=4903710306530758&ev=PageView&noscript=1"
   (function loop() { if (heroOn) { t += .06; frame(); } if (!reduce) requestAnimationFrame(loop); })();
 
   // --- realtime reel ---
-  const vids = G.filter(g => g.type === 'video' && g.tag === 'Realtime');
+  const vids = G.filter(g => g.type === 'video' && g.tag === 'Realtime').sort((a, b) => (a.reel || 99) - (b.reel || 99));
   $('#reel').innerHTML = vids.slice(0, 3).map(v =>
     `<figure><video src="${v.src}" poster="${v.thumb}" muted loop playsinline preload="metadata"></video>
      <figcaption><i class="rec"></i>${v.title.replace(/^Live viewport:\s*/, '')} · live viewport</figcaption></figure>`).join('');
