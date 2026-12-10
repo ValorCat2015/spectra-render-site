@@ -2,7 +2,7 @@
   "_doc": "Gallery order + captions. Source media lives in ~/Valor Cat - Series/www/spectra-render/Gallery; run tools/build_gallery.py. crop_top strips a Blender viewport header (px). Files not listed here are appended with a title derived from the filename.",
   "items": [
     {"src": "DiamondBod.png", "title": "Diamond Body", "caption": "Dispersion fire through cut crystal and thin-film colour on a soap bubble, traced wavelength by wavelength.", "crop_top": 16, "tag": "Dispersion · Thin film"},
-    {"src": "Hair_Groom.png", "title": "Hair", "caption": "Every strand a real curve, down to the flyaways at the hairline.", "tag": "Hair"},
+    {"src": "Hair_Groom.mp4", "title": "Hair", "caption": "Every strand a real curve, from a macro close-up out to the whole head. Live in Spectra's viewport.", "crop_top": 44, "tag": "Hair"},
     {"src": "Mosquito.png", "title": "Mosquito", "caption": "Macro study: pale scales, fine bristles and a shallow depth of field.", "tag": "Creature"},
     {"src": "Mantis.mp4", "title": "Live viewport: Mantis", "caption": "From the whole animal down to the facets of its eye and the hairs on its legs. Live viewport render on a laptop, with real-time wave-optics lens simulation.", "tag": "Realtime"},
     {"src": "INT_SciLab.mp4", "title": "Live viewport: Science Lab", "caption": "Flying through the new lab set, captured straight from Blender's Rendered viewport on a laptop. No offline render.", "tag": "Realtime"},

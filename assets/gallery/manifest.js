@@ -10,13 +10,13 @@ window.GALLERY = [
   "tag": "Dispersion \u00b7 Thin film"
  },
  {
-  "type": "image",
-  "src": "assets/gallery/hair-groom.webp",
-  "thumb": "assets/gallery/hair-groom-thumb.webp",
-  "w": 908,
-  "h": 1112,
+  "type": "video",
+  "src": "assets/gallery/hair-groom.mp4",
+  "thumb": "assets/gallery/hair-groom-poster.webp",
+  "w": 1094,
+  "h": 1164,
   "title": "Hair",
-  "caption": "Every strand a real curve, down to the flyaways at the hairline.",
+  "caption": "Every strand a real curve, from a macro close-up out to the whole head. Live in Spectra's viewport.",
   "tag": "Hair"
  },
  {
