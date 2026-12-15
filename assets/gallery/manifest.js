@@ -53,6 +53,17 @@ window.GALLERY = [
   "reel": 2
  },
  {
+  "type": "video",
+  "src": "assets/gallery/phantom.mp4",
+  "thumb": "assets/gallery/phantom-poster.webp",
+  "w": 1106,
+  "h": 1238,
+  "title": "Live viewport: Phantom",
+  "caption": "Armor and fabric from the whole figure down to the scratches in the paint and the fibers of the cloth, path traced live in Blender's Rendered viewport.",
+  "tag": "Realtime",
+  "reel": 4
+ },
+ {
   "type": "image",
   "src": "assets/gallery/gauntlet-junkshop.webp",
   "thumb": "assets/gallery/gauntlet-junkshop-thumb.webp",
