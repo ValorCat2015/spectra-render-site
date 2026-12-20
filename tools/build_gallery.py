@@ -48,15 +48,25 @@ def build_still(src: Path, key: str, crop: int) -> dict:
     return {"type": "image", "src": f"assets/gallery/{full.name}", "thumb": f"assets/gallery/{thumb.name}", "w": w, "h": h}
 
 
-def build_video(src: Path, key: str, crop: int) -> dict:
+def build_video(src: Path, key: str, crop: int, crf: int = 24, cut: list | None = None) -> dict:
     mp4, poster = OUT / f"{key}.mp4", OUT / f"{key}-poster.webp"
     vf = (f"crop=iw:ih-{crop}:0:{crop}," if crop else "") + "scale='min(1280,iw)':-2,format=yuv420p"
     if not mp4.exists() or mp4.stat().st_mtime < src.stat().st_mtime:
         run("ffmpeg", "-v", "error", "-y", "-i", str(src), "-an", "-vf", vf, "-c:v", "libx264",
-            "-preset", "slow", "-crf", "24", "-movflags", "+faststart", str(mp4))
+            "-preset", "slow", "-crf", str(crf), "-movflags", "+faststart", str(mp4))
         run("ffmpeg", "-v", "error", "-y", "-ss", "1", "-i", str(mp4), "-frames:v", "1", "-q:v", "80", str(poster))
     w, h = dims(poster)
-    return {"type": "video", "src": f"assets/gallery/{mp4.name}", "thumb": f"assets/gallery/{poster.name}", "w": w, "h": h}
+    out = {"type": "video", "src": f"assets/gallery/{mp4.name}", "thumb": f"assets/gallery/{poster.name}", "w": w, "h": h}
+    if cut:
+        # The cut list is in the name, so editing it rebuilds the clip and busts the browser cache.
+        short = OUT / f"{key}-reel-{hashlib.sha256(json.dumps(cut).encode()).hexdigest()[:6]}.mp4"
+        if not short.exists() or short.stat().st_mtime < src.stat().st_mtime:
+            keep = "+".join(f"between(t,{a},{b})" for a, b in cut)
+            run("ffmpeg", "-v", "error", "-y", "-i", str(src), "-an", "-vf",
+                f"fps=30,select='{keep}',setpts=N/30/TB,{vf}", "-c:v", "libx264",
+                "-preset", "slow", "-crf", str(crf), "-movflags", "+faststart", str(short))
+        out["reel_src"] = f"assets/gallery/{short.name}"
+    return out
 
 
 def main() -> None:
@@ -72,7 +82,8 @@ def main() -> None:
             print(f"skip (missing): {src}", file=sys.stderr)
             continue
         key, crop = slug(src.stem), int(item.get("crop_top", 0))
-        built = (build_video if src.suffix.lower() in VIDEO else build_still)(src, key, crop)
+        built = (build_video(src, key, crop, item.get("crf", 24), item.get("reel_cut"))
+                 if src.suffix.lower() in VIDEO else build_still(src, key, crop))
         manifest.append(built | {"title": item.get("title") or title_of(src.stem),
                                  "caption": item.get("caption", ""), "tag": item.get("tag", "")}
                         | ({"reel": item["reel"]} if "reel" in item else {}))
