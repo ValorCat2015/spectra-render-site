@@ -17,7 +17,8 @@ window.GALLERY = [
   "h": 1240,
   "title": "Live viewport: Patches",
   "caption": "A full coat of fur, from the whole dog down to whiskers, teeth, the woven collar and the metal tag, path traced live in Blender's Rendered viewport.",
-  "tag": "Realtime"
+  "tag": "Realtime",
+  "reel": 1
  },
  {
   "type": "video",
@@ -28,7 +29,7 @@ window.GALLERY = [
   "title": "Live viewport: Mark",
   "caption": "A full strand groom, from a macro close-up out to the whole head, path traced interactively in Blender's Rendered viewport on a laptop. No offline render.",
   "tag": "Realtime",
-  "reel": 3
+  "reel": 4
  },
  {
   "type": "image",
@@ -49,7 +50,7 @@ window.GALLERY = [
   "title": "Live viewport: Mantis",
   "caption": "From the whole animal down to the facets of its eye and the hairs on its legs. Live viewport render on a laptop, with real-time wave-optics lens simulation.",
   "tag": "Realtime",
-  "reel": 1
+  "reel": 2
  },
  {
   "type": "video",
@@ -60,7 +61,7 @@ window.GALLERY = [
   "title": "Live viewport: Science Lab",
   "caption": "Flying through the new lab set, captured straight from Blender's Rendered viewport on a laptop. No offline render.",
   "tag": "Realtime",
-  "reel": 2
+  "reel": 3
  },
  {
   "type": "video",
@@ -71,7 +72,7 @@ window.GALLERY = [
   "title": "Live viewport: Phantom",
   "caption": "Armor and fabric from the whole figure down to the scratches in the paint and the fibers of the cloth, path traced live in Blender's Rendered viewport.",
   "tag": "Realtime",
-  "reel": 4
+  "reel": 5
  },
  {
   "type": "image",
