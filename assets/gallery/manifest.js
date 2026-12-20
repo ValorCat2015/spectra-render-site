@@ -11,6 +11,16 @@ window.GALLERY = [
  },
  {
   "type": "video",
+  "src": "assets/gallery/patches.mp4",
+  "thumb": "assets/gallery/patches-poster.webp",
+  "w": 1146,
+  "h": 1240,
+  "title": "Live viewport: Patches",
+  "caption": "A full coat of fur, from the whole dog down to whiskers, teeth, the woven collar and the metal tag, path traced live in Blender's Rendered viewport.",
+  "tag": "Realtime"
+ },
+ {
+  "type": "video",
   "src": "assets/gallery/hair-groom.mp4",
   "thumb": "assets/gallery/hair-groom-poster.webp",
   "w": 1094,
