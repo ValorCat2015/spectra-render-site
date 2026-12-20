@@ -67,10 +67,10 @@ window.GALLERY = [
   "type": "video",
   "src": "assets/gallery/phantom.mp4",
   "thumb": "assets/gallery/phantom-poster.webp",
-  "w": 1106,
-  "h": 1238,
+  "w": 1222,
+  "h": 1314,
   "title": "Live viewport: Phantom",
-  "caption": "Armor and fabric from the whole figure down to the scratches in the paint and the fibers of the cloth, path traced live in Blender's Rendered viewport.",
+  "caption": "Posing a full character rig in Blender's Rendered viewport. The body, head and arms move while the armor, visor and lighting are path traced live.",
   "tag": "Realtime",
   "reel": 5
  },
