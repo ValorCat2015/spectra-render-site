@@ -29,7 +29,7 @@ window.GALLERY = [
   "title": "Live viewport: Mark",
   "caption": "A full strand groom, from a macro close-up out to the whole head, path traced interactively in Blender's Rendered viewport on a laptop. No offline render.",
   "tag": "Realtime",
-  "reel": 4
+  "reel": 5
  },
  {
   "type": "image",
@@ -50,7 +50,7 @@ window.GALLERY = [
   "title": "Live viewport: Mantis",
   "caption": "From the whole animal down to the facets of its eye and the hairs on its legs. Live viewport render on a laptop, with real-time wave-optics lens simulation.",
   "tag": "Realtime",
-  "reel": 2
+  "reel": 4
  },
  {
   "type": "video",
@@ -72,7 +72,7 @@ window.GALLERY = [
   "title": "Live viewport: Phantom",
   "caption": "Posing a full character rig in Blender's Rendered viewport. The body, head and arms move while the armor, visor and lighting are path traced live.",
   "tag": "Realtime",
-  "reel": 5
+  "reel": 2
  },
  {
   "type": "image",
