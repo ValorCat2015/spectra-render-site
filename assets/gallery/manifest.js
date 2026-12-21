@@ -22,6 +22,16 @@ window.GALLERY = [
  },
  {
   "type": "video",
+  "src": "assets/gallery/lady-litter.mp4",
+  "thumb": "assets/gallery/lady-litter-poster.webp",
+  "w": 1022,
+  "h": 1190,
+  "title": "Live viewport: Lady Litter",
+  "caption": "Circling a character and her jetpack: brushed metal, brass gauges, glowing vents and heat-tinted nozzles, path traced live in Blender's Rendered viewport.",
+  "tag": "Realtime"
+ },
+ {
+  "type": "video",
   "src": "assets/gallery/hair-groom.mp4",
   "thumb": "assets/gallery/hair-groom-poster.webp",
   "w": 1094,

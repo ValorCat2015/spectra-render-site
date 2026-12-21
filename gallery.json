@@ -3,6 +3,7 @@
   "items": [
     {"src": "DiamondBod.png", "title": "Diamond Body", "caption": "Dispersion fire through cut crystal and thin-film colour on a soap bubble, traced wavelength by wavelength.", "crop_top": 16, "tag": "Dispersion · Thin film"},
     {"src": "Patches.mp4", "title": "Live viewport: Patches", "caption": "A full coat of fur, from the whole dog down to whiskers, teeth, the woven collar and the metal tag, path traced live in Blender's Rendered viewport.", "tag": "Realtime", "reel": 1},
+    {"src": "Lady_Litter.mp4", "title": "Live viewport: Lady Litter", "caption": "Circling a character and her jetpack: brushed metal, brass gauges, glowing vents and heat-tinted nozzles, path traced live in Blender's Rendered viewport.", "tag": "Realtime"},
     {"src": "Hair_Groom.mp4", "title": "Live viewport: Mark", "caption": "A full strand groom, from a macro close-up out to the whole head, path traced interactively in Blender's Rendered viewport on a laptop. No offline render.", "crop_top": 44, "tag": "Realtime", "reel": 5},
     {"src": "Mosquito.png", "title": "Mosquito", "caption": "Macro study: pale scales, fine bristles and a shallow depth of field.", "tag": "Creature"},
     {"src": "Mantis.mp4", "title": "Live viewport: Mantis", "caption": "From the whole animal down to the facets of its eye and the hairs on its legs. Live viewport render on a laptop, with real-time wave-optics lens simulation.", "tag": "Realtime", "reel": 4},
