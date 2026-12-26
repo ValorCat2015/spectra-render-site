@@ -21,6 +21,17 @@ window.GALLERY = [
   "reel": 1
  },
  {
+  "type": "image",
+  "src": "assets/gallery/disco-ball.webp",
+  "thumb": "assets/gallery/disco-ball-thumb.webp",
+  "w": 1600,
+  "h": 1000,
+  "title": "Disco Ball",
+  "caption": "A mirror ball and a cut crystal in haze throw beams, patches of light and rainbow colors across a room. Development build, denoised.",
+  "tag": "Caustics",
+  "alt": "A mirror ball and a hanging cut crystal in a dark, hazy room: white and pink beams cross the air, with small patches of pink, white and rainbow light on the floor, rendered by Spectra"
+ },
+ {
   "type": "video",
   "src": "assets/gallery/lady-litter.mp4",
   "thumb": "assets/gallery/lady-litter-poster.webp",

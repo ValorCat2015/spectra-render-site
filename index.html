@@ -525,7 +525,7 @@ src="https://www.facebook.com/tr?id=4903710306530758&ev=PageView&noscript=1"
 })();
 </script>
 <script>if (new URLSearchParams(location.search).get("beta") === "thanks") { fbq("track", "Lead"); document.getElementById("beta").classList.add("done"); history.replaceState(null, "", location.pathname + location.hash); }</script>
-<script src="assets/gallery/manifest.js?v=6e2aed92"></script>
+<script src="assets/gallery/manifest.js?v=694d82ba"></script>
 <script>
 (() => {
   const G = window.GALLERY || [];
@@ -571,7 +571,7 @@ src="https://www.facebook.com/tr?id=4903710306530758&ev=PageView&noscript=1"
     `<figure class="tile" data-i="${i}" data-tags="${g.tag || ''}">
        ${g.type === 'video'
          ? `<video src="${g.src}" poster="${g.thumb}" width="${g.w}" height="${g.h}" muted loop playsinline preload="metadata" aria-label="${g.title}"></video>`
-         : `<img src="${g.thumb}" width="${g.w}" height="${g.h}" alt="${g.title}" loading="lazy">`}
+         : `<img src="${g.thumb}" width="${g.w}" height="${g.h}" alt="${g.alt || g.title}" loading="lazy">`}
        ${g.type === 'video' ? `<span class="play"><i class="tri"></i>${g.tag === 'Realtime' ? 'Live' : 'Video'}</span>` : ''}
        <figcaption class="meta"><b>${g.title}</b><span>${g.tag || ''}</span></figcaption></figure>`).join('');
   document.querySelectorAll('#masonry video').forEach(v => vio.observe(v));
@@ -587,7 +587,7 @@ src="https://www.facebook.com/tr?id=4903710306530758&ev=PageView&noscript=1"
     const vis = [...document.querySelectorAll('.tile:not(.hide)')].map(el => +el.dataset.i);
     cur = vis.includes(i) ? i : vis[0]; const g = G[cur];
     $('#lbStage').innerHTML = g.type === 'video'
-      ? `<video src="${g.src}" autoplay muted loop playsinline controls></video>` : `<img src="${g.src}" alt="${g.title}">`;
+      ? `<video src="${g.src}" autoplay muted loop playsinline controls></video>` : `<img src="${g.src}" alt="${g.alt || g.title}">`;
     $('#lbTitle').textContent = g.title; $('#lbCap').textContent = g.caption || '';
     lb.classList.add('open'); lb._vis = vis;
   }
